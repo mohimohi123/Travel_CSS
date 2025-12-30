@@ -1,0 +1,51 @@
+body {
+    font-family: Arial;
+    background-color: #e6f2ff;
+    margin: 10px;
+}
+
+h1 {
+    background-color: #3399ff;
+    color: white;
+    padding: 10px;
+}
+
+h2, h3 {
+    color: #003366;
+}
+
+a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+}
+
+a:hover {
+    background-color: #3399ff;
+    color: white;
+    padding: 4px;
+}
+
+table {
+    background-color: #cce6ff;
+}
+
+td {
+    background-color: #99ccff;
+}
+
+td a:hover {
+    background-color: #0066cc;
+    color: white;
+}
+
+input {
+    padding: 5px;
+}
+
+input[type="submit"] {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 6px;
+}
